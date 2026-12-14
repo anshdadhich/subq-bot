@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SubQ Bot</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>SubQ Bot</h1>
+      <div class="controls">
+        <input id="bot" value="demo" aria-label="Bot id" />
+        <button id="connect">Connect</button>
+        <button id="stop" disabled>Stop</button>
+        <button id="take">Take control</button>
+        <button id="release" disabled>Hand back</button>
+        <span id="status" class="status">idle</span>
+      </div>
+    </header>
+    <main>
+      <section id="chat" class="chat"></section>
+      <aside class="side">
+        <h2>Actions</h2>
+        <div id="actions" class="actions"></div>
+        <h2>Approvals</h2>
+        <div id="approvals" class="approvals"></div>
+        <h2>Live view</h2>
+        <div id="live" class="live">Screenshots appear here while the bot works.</div>
+        <h2>Memory</h2>
+        <form id="memory-form">
+          <input id="memory-text" placeholder="Remember this..." aria-label="Memory note" />
+          <button type="submit">Add</button>
+        </form>
+        <ul id="memory"></ul>
+      </aside>
+    </main>
+    <form id="composer" class="composer">
+      <textarea id="prompt" rows="2" placeholder="Tell the bot what to do..." aria-label="Message"></textarea>
+      <button type="submit" id="send" disabled>Send</button>
+    </form>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
